@@ -29,13 +29,11 @@ Building things with **Angular**, **.NET / C#**, and **TypeScript**
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
-### 📌 Featured Projects
-
-> My featured projects are pinned directly on my profile — check the **Pinned** section above my repositories on [github.com/bdshanto](https://github.com/bdshanto).
-
 ### 🔗 Connect with Me
 
 <p align="left">
 <a href="https://dev.to/bdshanto" target="_blank"><img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="dev.to" /></a>
 <a href="https://twitter.com/haasib25" target="_blank"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
+<a href="https://linkedin.com/in/bdshanto" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+
 </p>
