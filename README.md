@@ -30,18 +30,6 @@ Building things with **Angular**, **.NET / C#**, and **TypeScript**
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
-### 🏆 Trophies
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=bdshanto&theme=tokyonight&no-frame=true&row=1&column=6&hide=Stars" alt="GitHub Trophies" />
-</p>
-
-### 📈 Contribution Activity
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bdshanto&theme=tokyo-night&hide_border=true" alt="Contribution Activity Graph" />
-</p>
-
 ### 📌 Featured Projects
 
 > My featured projects are pinned directly on my profile — check the **Pinned** section above my repositories on [github.com/bdshanto](https://github.com/bdshanto).
